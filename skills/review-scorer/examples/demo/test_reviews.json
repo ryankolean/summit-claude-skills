@@ -1,0 +1,369 @@
+{
+ "_about": "Made-up test reviews for the demo client. None of these are real reviews or real people. 'expected' is a hand label made before running the scorer, used only to grade it.",
+ "reviews": [
+  {
+   "id": "demo-01",
+   "source": "made-up",
+   "stars": 5,
+   "text": "The fish tacos were fantastic and our server was friendly and quick. Great spot.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "food",
+     "service"
+    ]
+   }
+  },
+  {
+   "id": "demo-02",
+   "source": "made-up",
+   "stars": 1,
+   "text": "We waited over an hour for our food and nobody checked on us. The burger was cold when it finally came. Never again.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "food",
+     "service",
+     "wait"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-03",
+   "source": "made-up",
+   "stars": 4,
+   "text": "Really good clam chowder and a cozy room. A little pricey for the portion size.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [
+     "price"
+    ],
+    "praise": [
+     "atmosphere",
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-04",
+   "source": "made-up",
+   "stars": 2,
+   "text": "Overpriced and bland. Twenty dollars for a salad that was mostly lettuce.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "food",
+     "price"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-05",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Best margarita in town and the bartender was awesome. The patio is lovely at sunset.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "atmosphere",
+     "drink",
+     "service"
+    ]
+   }
+  },
+  {
+   "id": "demo-06",
+   "source": "made-up",
+   "stars": 3,
+   "text": "Food was fine but the music was so loud we could not hear each other.",
+   "expected": {
+    "sentiment": "mixed",
+    "flags": [
+     "atmosphere"
+    ],
+    "praise": [
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-07",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Booked them to cater our office party and everything was perfect. Easy to work with and the food was a hit.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "catering",
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-08",
+   "source": "made-up",
+   "stars": 1,
+   "text": "Rude host, dirty table, and the fries were soggy. Do not waste your money.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "atmosphere",
+     "food",
+     "price",
+     "service"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-09",
+   "source": "made-up",
+   "stars": 4,
+   "text": "Great brunch, the pancakes were fluffy. The wait for a table on Sunday was long though.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [
+     "wait"
+    ],
+    "praise": [
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-10",
+   "source": "made-up",
+   "stars": 2,
+   "text": "Our server forgot half our order and the kitchen was slow. The beer list was good at least.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "service",
+     "wait"
+    ],
+    "praise": [
+     "drink"
+    ]
+   }
+  },
+  {
+   "id": "demo-11",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Wonderful dinner. Attentive staff, delicious food, fair prices.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "food",
+     "price",
+     "service"
+    ]
+   }
+  },
+  {
+   "id": "demo-12",
+   "source": "made-up",
+   "stars": 3,
+   "text": "The burger was good but the menu is pretty limited and there is nothing for vegetarians.",
+   "expected": {
+    "sentiment": "mixed",
+    "flags": [
+     "menu"
+    ],
+    "praise": [
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-13",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Amazing pie for dessert and the coffee was excellent. Will be back.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "drink",
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-14",
+   "source": "made-up",
+   "stars": 1,
+   "text": "Found a hair in my chowder and the manager did not seem to care.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "food",
+     "service"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-15",
+   "source": "made-up",
+   "stars": 4,
+   "text": "Solid cocktails and a fun vibe. Service was a bit slow on a busy night.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [
+     "service",
+     "wait"
+    ],
+    "praise": [
+     "atmosphere",
+     "drink"
+    ]
+   }
+  },
+  {
+   "id": "demo-16",
+   "source": "made-up",
+   "stars": 2,
+   "text": "Too noisy and cramped, and the tacos were greasy.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "atmosphere",
+     "food"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-17",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Friendly staff, great food, beautiful room. One of our favorites.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "atmosphere",
+     "food",
+     "service"
+    ]
+   }
+  },
+  {
+   "id": "demo-18",
+   "source": "made-up",
+   "stars": 3,
+   "text": "Decent wine list but the food took forever and arrived lukewarm.",
+   "expected": {
+    "sentiment": "mixed",
+    "flags": [
+     "food",
+     "wait"
+    ],
+    "praise": [
+     "drink"
+    ]
+   }
+  },
+  {
+   "id": "demo-19",
+   "source": "made-up",
+   "stars": 4,
+   "text": "The smash burger was excellent. Wish they had more seating outside.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [
+     "atmosphere"
+    ],
+    "praise": [
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-20",
+   "source": "made-up",
+   "stars": 1,
+   "text": "Terrible experience. Waited forty minutes for drinks and the server was rude when we asked.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "drink",
+     "service",
+     "wait"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-21",
+   "source": "made-up",
+   "stars": 5,
+   "text": "Great value for the quality. Generous portions and everything was fresh.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [],
+    "praise": [
+     "food",
+     "price"
+    ]
+   }
+  },
+  {
+   "id": "demo-22",
+   "source": "made-up",
+   "stars": 2,
+   "text": "Disappointing. The salad was wilted and the dessert tasted stale.",
+   "expected": {
+    "sentiment": "negative",
+    "flags": [
+     "food"
+    ],
+    "praise": []
+   }
+  },
+  {
+   "id": "demo-23",
+   "source": "made-up",
+   "stars": 4,
+   "text": "Lovely atmosphere and good food. Our drinks came out a little late.",
+   "expected": {
+    "sentiment": "positive",
+    "flags": [
+     "wait"
+    ],
+    "praise": [
+     "atmosphere",
+     "food"
+    ]
+   }
+  },
+  {
+   "id": "demo-24",
+   "source": "made-up",
+   "stars": 3,
+   "text": "Nice staff but the prices have gone up a lot and the portions have gotten smaller.",
+   "expected": {
+    "sentiment": "mixed",
+    "flags": [
+     "food",
+     "price"
+    ],
+    "praise": [
+     "service"
+    ]
+   }
+  }
+ ],
+ "baseline": {
+  "sentiment": 21,
+  "problem_categories": 16
+ },
+ "_baseline_about": "The reference check fails if the shared rules score these reviews worse than this (labels matched, problem categories found)."
+}

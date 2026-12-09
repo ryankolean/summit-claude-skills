@@ -1,0 +1,1180 @@
+{
+ "_about": "Generic restaurant review rules. Business-specific words (dishes, owner names) live in each client's client.json. RULES.md explains every part in plain words. Edit lists here; the scorer reads this file and never decides anything on its own.",
+ "version": "1.0",
+ "star_points": {
+  "1": -2,
+  "2": -1,
+  "3": 0,
+  "4": 1,
+  "5": 2
+ },
+ "blend": {
+  "star": 0.5,
+  "text": 0.5
+ },
+ "bands": {
+  "positive_min": 70,
+  "negative_below": 40
+ },
+ "alert": {
+  "max_stars": 3,
+  "red_flags_alert": false,
+  "red_flags": [
+   "scam",
+   "robbed",
+   "food poisoning",
+   "poisoning",
+   "got sick",
+   "made me sick",
+   "allergic reaction",
+   "hair in",
+   "bug in",
+   "health department",
+   "racist",
+   "discriminat*",
+   "lawsuit",
+   "refund"
+  ]
+ },
+ "negation": {
+  "window": 5,
+  "words": [
+   "not",
+   "no",
+   "never",
+   "without",
+   "hardly",
+   "nothing",
+   "nor",
+   "cannot",
+   "didnt",
+   "dont",
+   "wasnt",
+   "isnt",
+   "wont",
+   "cant"
+  ],
+  "blockers": [
+   ",",
+   "(",
+   ")",
+   "and"
+  ]
+ },
+ "contrast_words": [
+  "but",
+  "however",
+  "although",
+  "albeit",
+  "unfortunately"
+ ],
+ "category_labels": {
+  "food": "Food",
+  "drink": "Drinks",
+  "service": "Service and staff",
+  "wait": "Wait and pace",
+  "price": "Price and value",
+  "atmosphere": "Atmosphere and space",
+  "menu": "Menu range and concept",
+  "catering": "Catering and events",
+  "overall": "Overall experience"
+ },
+ "topics": {
+  "food": [
+   "food",
+   "dish",
+   "dishes",
+   "meal",
+   "meals",
+   "dinner",
+   "lunch",
+   "brunch",
+   "appetizer",
+   "appetizers",
+   "apps",
+   "entree",
+   "entrees",
+   "entrée",
+   "entrées",
+   "mains",
+   "course",
+   "courses",
+   "dessert",
+   "desserts",
+   "flavor",
+   "flavors",
+   "flavour",
+   "flavours",
+   "taste",
+   "tasted",
+   "tasting",
+   "seasoned",
+   "seasoning",
+   "ingredients",
+   "cuisine",
+   "seafood",
+   "portion",
+   "portions",
+   "presentation",
+   "plate",
+   "plates",
+   "bite",
+   "bites",
+   "cooked",
+   "tasting menu",
+   "prix fixe",
+   "prix-fixe",
+   "pre fixe",
+   "prix fixe menu",
+   "chef's tasting",
+   "chefs tasting menu"
+  ],
+  "drink": [
+   "drink",
+   "drinks",
+   "wine",
+   "wines",
+   "wine menu",
+   "wine list",
+   "pour",
+   "pours",
+   "bottle",
+   "bottles",
+   "glass",
+   "glasses",
+   "cocktail",
+   "cocktails",
+   "beer",
+   "beers",
+   "bartender",
+   "bartenders",
+   "open bar",
+   "alcohol",
+   "pop",
+   "soda",
+   "coke",
+   "coffee",
+   "spirits"
+  ],
+  "service": [
+   "service",
+   "staff",
+   "wait staff",
+   "waitstaff",
+   "waiter",
+   "waiters",
+   "waitress",
+   "waitresses",
+   "server",
+   "servers",
+   "host",
+   "hostess",
+   "hospitality",
+   "team",
+   "management",
+   "manager",
+   "coworker",
+   "coworkers"
+  ],
+  "wait": [
+   "wait",
+   "waited",
+   "waiting",
+   "delay",
+   "minutes",
+   "mins",
+   "min",
+   "hour",
+   "hours",
+   "reservation",
+   "reservations",
+   "shucker",
+   "pace",
+   "pacing",
+   "timely",
+   "re:\\b\\d+\\s*(-|to)?\\s*\\d*\\s*(min|mins|minutes)\\b"
+  ],
+  "price": [
+   "price",
+   "prices",
+   "pricing",
+   "priced",
+   "price point",
+   "cost",
+   "costs",
+   "money",
+   "dollar",
+   "dollars",
+   "value",
+   "bill",
+   "charge",
+   "charged",
+   "paid",
+   "pay",
+   "economical",
+   "for the price"
+  ],
+  "atmosphere": [
+   "atmosphere",
+   "vibe",
+   "ambiance",
+   "ambience",
+   "space",
+   "setting",
+   "decor",
+   "decorated",
+   "design",
+   "seating",
+   "seats",
+   "ledge",
+   "bathroom",
+   "bathrooms",
+   "restroom",
+   "music",
+   "noise",
+   "room",
+   "building",
+   "spot",
+   "interior",
+   "buzz"
+  ],
+  "menu": [
+   "menu",
+   "selection",
+   "options",
+   "variety",
+   "concept",
+   "identity",
+   "offerings"
+  ],
+  "catering": [
+   "wedding",
+   "cater",
+   "catered",
+   "catering",
+   "event",
+   "events",
+   "per head",
+   "open bar",
+   "wedding food",
+   "private event",
+   "rehearsal"
+  ],
+  "overall": [
+   "experience",
+   "experiences",
+   "evening",
+   "night",
+   "visit",
+   "time here"
+  ]
+ },
+ "sentiment": [
+  [
+   "amazing",
+   1,
+   null
+  ],
+  [
+   "awesome",
+   1,
+   null
+  ],
+  [
+   "excellent",
+   1,
+   null
+  ],
+  [
+   "excellence",
+   1,
+   null
+  ],
+  [
+   "fantastic",
+   1,
+   null
+  ],
+  [
+   "fabulous",
+   1,
+   null
+  ],
+  [
+   "delicious",
+   1,
+   null
+  ],
+  [
+   "incredible",
+   1,
+   null
+  ],
+  [
+   "wonderful",
+   1,
+   null
+  ],
+  [
+   "great",
+   1,
+   null
+  ],
+  [
+   "good",
+   1,
+   null
+  ],
+  [
+   "nice",
+   1,
+   null
+  ],
+  [
+   "solid",
+   1,
+   null
+  ],
+  [
+   "tasty",
+   1,
+   "food"
+  ],
+  [
+   "fresh",
+   1,
+   "food"
+  ],
+  [
+   "perfect",
+   1,
+   null
+  ],
+  [
+   "perfectly",
+   1,
+   null
+  ],
+  [
+   "best",
+   1,
+   null
+  ],
+  [
+   "love",
+   1,
+   null
+  ],
+  [
+   "loved",
+   1,
+   null
+  ],
+  [
+   "enjoy",
+   1,
+   null
+  ],
+  [
+   "enjoyed",
+   1,
+   null
+  ],
+  [
+   "impressed",
+   1,
+   null
+  ],
+  [
+   "impressive",
+   1,
+   null
+  ],
+  [
+   "beautiful",
+   1,
+   null
+  ],
+  [
+   "beautifully",
+   1,
+   null
+  ],
+  [
+   "fun",
+   1,
+   null
+  ],
+  [
+   "friendly",
+   1,
+   "service"
+  ],
+  [
+   "welcoming",
+   1,
+   "service"
+  ],
+  [
+   "attentive",
+   1,
+   "service"
+  ],
+  [
+   "passionate",
+   1,
+   null
+  ],
+  [
+   "genuine",
+   1,
+   null
+  ],
+  [
+   "professional",
+   1,
+   "service"
+  ],
+  [
+   "professionalism",
+   1,
+   "service"
+  ],
+  [
+   "cozy",
+   1,
+   "atmosphere"
+  ],
+  [
+   "cute",
+   1,
+   "atmosphere"
+  ],
+  [
+   "intimate",
+   1,
+   "atmosphere"
+  ],
+  [
+   "stylish",
+   1,
+   "atmosphere"
+  ],
+  [
+   "upscale",
+   1,
+   "atmosphere"
+  ],
+  [
+   "pleasant",
+   1,
+   null
+  ],
+  [
+   "creative",
+   1,
+   null
+  ],
+  [
+   "creativity",
+   1,
+   null
+  ],
+  [
+   "inventive",
+   1,
+   null
+  ],
+  [
+   "standout",
+   1,
+   null
+  ],
+  [
+   "standouts",
+   1,
+   null
+  ],
+  [
+   "highlight",
+   1,
+   null
+  ],
+  [
+   "brilliant",
+   1,
+   null
+  ],
+  [
+   "bravo",
+   1,
+   null
+  ],
+  [
+   "favorite",
+   1,
+   null
+  ],
+  [
+   "favourite",
+   1,
+   null
+  ],
+  [
+   "flavorful",
+   1,
+   "food"
+  ],
+  [
+   "outstanding",
+   1,
+   null
+  ],
+  [
+   "superb",
+   1,
+   null
+  ],
+  [
+   "satisfying",
+   1,
+   null
+  ],
+  [
+   "tender",
+   1,
+   "food"
+  ],
+  [
+   "extraordinary",
+   1,
+   null
+  ],
+  [
+   "exciting",
+   1,
+   null
+  ],
+  [
+   "happily",
+   1,
+   null
+  ],
+  [
+   "recommend",
+   1,
+   null
+  ],
+  [
+   "recommended",
+   1,
+   null
+  ],
+  [
+   "recommendation",
+   1,
+   null
+  ],
+  [
+   "reasonable",
+   1,
+   null
+  ],
+  [
+   "worth",
+   1,
+   null
+  ],
+  [
+   "rewards",
+   1,
+   null
+  ],
+  [
+   "luxurious",
+   1,
+   null
+  ],
+  [
+   "playful",
+   1,
+   null
+  ],
+  [
+   "mecca",
+   1,
+   null
+  ],
+  [
+   "appreciate",
+   1,
+   null
+  ],
+  [
+   "thank you",
+   1,
+   null
+  ],
+  [
+   "blown away",
+   1,
+   null
+  ],
+  [
+   "knocked it out of the park",
+   1,
+   null
+  ],
+  [
+   "re:\\bmelt(s|ing)? in your mouth\\b",
+   1,
+   "food"
+  ],
+  [
+   "well shucked",
+   1,
+   "food"
+  ],
+  [
+   "high vibe",
+   1,
+   "atmosphere"
+  ],
+  [
+   "dialed in",
+   1,
+   null
+  ],
+  [
+   "can't wait",
+   1,
+   null
+  ],
+  [
+   "nothing else like",
+   1,
+   null
+  ],
+  [
+   "couldn't eat another bite",
+   1,
+   "food"
+  ],
+  [
+   "the way to go",
+   1,
+   null
+  ],
+  [
+   "know what they're doing",
+   1,
+   null
+  ],
+  [
+   "bringing the goods",
+   1,
+   null
+  ],
+  [
+   "hands down",
+   1,
+   null
+  ],
+  [
+   "re:\\b(get|try|order) the\\b",
+   1,
+   null
+  ],
+  [
+   "don't skip",
+   1,
+   null
+  ],
+  [
+   "do not skip",
+   1,
+   null
+  ],
+  [
+   "return",
+   1,
+   null
+  ],
+  [
+   "come back",
+   1,
+   null
+  ],
+  [
+   "go back",
+   1,
+   null
+  ],
+  [
+   "be back",
+   1,
+   null
+  ],
+  [
+   "coming back",
+   1,
+   null
+  ],
+  [
+   "dine here again",
+   1,
+   null
+  ],
+  [
+   "check it out again",
+   1,
+   null
+  ],
+  [
+   "repeat",
+   1,
+   null
+  ],
+  [
+   "visit again",
+   1,
+   null
+  ],
+  [
+   "bad",
+   -1,
+   null
+  ],
+  [
+   "awful",
+   -1,
+   null
+  ],
+  [
+   "terrible",
+   -1,
+   null
+  ],
+  [
+   "horrible",
+   -1,
+   null
+  ],
+  [
+   "worst",
+   -1,
+   null
+  ],
+  [
+   "disappoint*",
+   -1,
+   null
+  ],
+  [
+   "underwhelming",
+   -1,
+   null
+  ],
+  [
+   "mediocre",
+   -1,
+   null
+  ],
+  [
+   "bland",
+   -1,
+   "food"
+  ],
+  [
+   "under seasoned",
+   -1,
+   "food"
+  ],
+  [
+   "underseasoned",
+   -1,
+   "food"
+  ],
+  [
+   "vinegary",
+   -1,
+   "food"
+  ],
+  [
+   "old",
+   -1,
+   "food"
+  ],
+  [
+   "stale",
+   -1,
+   "food"
+  ],
+  [
+   "soggy",
+   -1,
+   "food"
+  ],
+  [
+   "overcooked",
+   -1,
+   "food"
+  ],
+  [
+   "undercooked",
+   -1,
+   "food"
+  ],
+  [
+   "greasy",
+   -1,
+   "food"
+  ],
+  [
+   "was off",
+   -1,
+   "food"
+  ],
+  [
+   "tasted off",
+   -1,
+   "food"
+  ],
+  [
+   "less than a meal",
+   -1,
+   "food"
+  ],
+  [
+   "slow",
+   -1,
+   "wait"
+  ],
+  [
+   "delayed",
+   -1,
+   "wait"
+  ],
+  [
+   "too long",
+   -1,
+   "wait"
+  ],
+  [
+   "took forever",
+   -1,
+   "wait"
+  ],
+  [
+   "forgot",
+   -1,
+   "service"
+  ],
+  [
+   "forgotten",
+   -1,
+   "service"
+  ],
+  [
+   "ignored",
+   -1,
+   "service"
+  ],
+  [
+   "rude",
+   -1,
+   "service"
+  ],
+  [
+   "no apology",
+   -1,
+   "service"
+  ],
+  [
+   "bumped",
+   -1,
+   "service"
+  ],
+  [
+   "blame",
+   -1,
+   "service"
+  ],
+  [
+   "complain",
+   -1,
+   "service"
+  ],
+  [
+   "gossipy",
+   -1,
+   "service"
+  ],
+  [
+   "afraid",
+   -1,
+   "service"
+  ],
+  [
+   "worried",
+   -1,
+   "service"
+  ],
+  [
+   "overpriced",
+   -1,
+   "price"
+  ],
+  [
+   "overcharge*",
+   -1,
+   "price"
+  ],
+  [
+   "scam",
+   -1,
+   "price"
+  ],
+  [
+   "robbed",
+   -1,
+   "price"
+  ],
+  [
+   "pricey",
+   -1,
+   "price"
+  ],
+  [
+   "expensive",
+   -1,
+   "price"
+  ],
+  [
+   "a lot of money",
+   -1,
+   "price"
+  ],
+  [
+   "kind of money",
+   -1,
+   "price"
+  ],
+  [
+   "save your money",
+   -1,
+   "price"
+  ],
+  [
+   "spent more",
+   -1,
+   "price"
+  ],
+  [
+   "didn't justify",
+   -1,
+   "price"
+  ],
+  [
+   "cramped",
+   -1,
+   "atmosphere"
+  ],
+  [
+   "loud",
+   -1,
+   "atmosphere"
+  ],
+  [
+   "noisy",
+   -1,
+   "atmosphere"
+  ],
+  [
+   "pretentious",
+   -1,
+   "atmosphere"
+  ],
+  [
+   "limited",
+   -1,
+   "menu"
+  ],
+  [
+   "uncomfortable",
+   -1,
+   null
+  ],
+  [
+   "frustrating",
+   -1,
+   null
+  ],
+  [
+   "frustrated",
+   -1,
+   null
+  ],
+  [
+   "skimpy",
+   -1,
+   null
+  ],
+  [
+   "smallest",
+   -1,
+   null
+  ],
+  [
+   "tacky",
+   -1,
+   null
+  ],
+  [
+   "joke",
+   -1,
+   null
+  ],
+  [
+   "beware",
+   -1,
+   null
+  ],
+  [
+   "random",
+   -1,
+   null
+  ],
+  [
+   "cuts corners",
+   -1,
+   null
+  ],
+  [
+   "run out",
+   -1,
+   null
+  ],
+  [
+   "ran out",
+   -1,
+   null
+  ],
+  [
+   "gave up",
+   -1,
+   null
+  ],
+  [
+   "not sure",
+   -1,
+   null
+  ],
+  [
+   "don't understand",
+   -1,
+   null
+  ],
+  [
+   "won't get",
+   -1,
+   null
+  ],
+  [
+   "didn't live up",
+   -1,
+   null
+  ],
+  [
+   "huge miss",
+   -1,
+   null
+  ],
+  [
+   "left a lot to be desired",
+   -1,
+   null
+  ],
+  [
+   "issue",
+   -1,
+   null
+  ],
+  [
+   "problem",
+   -1,
+   null
+  ],
+  [
+   "negative",
+   -1,
+   null
+  ],
+  [
+   "unfortunately",
+   -1,
+   null
+  ],
+  [
+   "i preferred",
+   -1,
+   null
+  ],
+  [
+   "not so much",
+   -1,
+   null
+  ],
+  [
+   "do not under any circumstances",
+   -1,
+   null
+  ],
+  [
+   "avoid",
+   -1,
+   null
+  ],
+  [
+   "stay away",
+   -1,
+   null
+  ],
+  [
+   "re:\\bso many (great|wonderful|good|other|better) (places|choices|restaurants|options)\\b",
+   -1,
+   null
+  ],
+  [
+   "re:\\bmuch better (meal|food|experience|value)\\b",
+   -1,
+   null
+  ]
+ ],
+ "neutral": [
+  "don't get me wrong",
+  "don't mind spending money",
+  "old bay",
+  "not even close"
+ ],
+ "suggestion": [
+  "\\bmy advice\\b",
+  "\\brethink\\b",
+  "\\bneed(s)? to\\b",
+  "\\bshould\\b",
+  "\\bwish\\b",
+  "\\bhad we (have )?known\\b",
+  "\\bwould have been\\b",
+  "\\bhop(e|ing) they\\b",
+  "\\bif only\\b",
+  "\\bplease\\b"
+ ],
+ "human_check": {
+  "high_stars_min": 4,
+  "low_stars_max": 2
+ },
+ "phrase_chars": 160,
+ "tracker": {
+  "freshness_hours": 24
+ }
+}
