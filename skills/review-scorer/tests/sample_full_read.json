@@ -1,0 +1,14 @@
+{
+  "_note": "Made-up weekly read for the tests. Pat, Lee and New Example are not real reviewers.",
+  "read_at": "2026-12-08T15:00:00Z",
+  "reviews": [
+    {"author": "Pat Example", "stars": 2, "age": "a week ago",
+     "text": "The fish tacos were cold and the service was slow. We waited 40 minutes for our food.", "owner_replied": false},
+    {"author": "Lee Example", "stars": 5, "age": "a week ago",
+     "text": "Best smash burger I have had in years and the staff were so friendly.", "owner_replied": true},
+    {"author": "New Example", "stars": 4, "age": "2 days ago",
+     "text": "Great cocktails, a little loud on a Saturday.", "owner_replied": false},
+    {"author": "Morgan Sample", "stars": 5, "age": "2 weeks ago", "text": "", "owner_replied": false},
+    {"author": "Old Example", "stars": 5, "age": "Edited 3 months ago", "text": "Lovely.", "owner_replied": true}
+  ]
+}

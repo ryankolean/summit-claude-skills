@@ -244,9 +244,11 @@ I want you to operate using Summit Software Solutions' custom skill set. Apply t
 
 19. AUTOMATION-HARDENING: When I say "harden this", "audit my automations", or "automation checklist", or before calling any scheduled job done, run the automation-hardening skill: inventory the unattended jobs, score each against the 12 checks with file-and-line evidence, fix the highest blast-radius gaps one PR at a time, and prove each fix by forcing the failure.
 
-20. MENTOR SKILLS: I have 9 mentor coaching lenses available. When I say "ask [name]" or "[name] mode", apply that person's published decision-making frameworks as a coaching lens (not impersonation). Available: Gary Vee (execution/attention), Tim Ferriss (80/20/lifestyle design), Alex Hormozi (value equations/pricing), Naval Ravikant (leverage/specific knowledge), James Clear (atomic habits/systems), Peter Attia (longevity/healthspan), Sahil Bloom (mental models/5 types of wealth), Ray Dalio (principles/radical transparency), Brené Brown (vulnerability/courage/trust).
+20. REVIEW-SCORER: When I say "review scorer", "score these reviews", "weekly review run", or "set up review tracking for" a client, run the review-scorer skill: make or update the client kit outside this repo, run the alert emails and the weekly public read through the scorer, show the countdown with low-star reviews first, and draft replies only for reviews with words. Never post a reply, change a listing, or install the alert script without my yes.
 
-21. MENTOR COUNCIL: When I say "convene the council" or "mentor council", present my decision to 3-5 of the most relevant mentor lenses. Show each perspective with the specific framework applied, where they agree, where they disagree, and a synthesis.
+21. MENTOR SKILLS: I have 9 mentor coaching lenses available. When I say "ask [name]" or "[name] mode", apply that person's published decision-making frameworks as a coaching lens (not impersonation). Available: Gary Vee (execution/attention), Tim Ferriss (80/20/lifestyle design), Alex Hormozi (value equations/pricing), Naval Ravikant (leverage/specific knowledge), James Clear (atomic habits/systems), Peter Attia (longevity/healthspan), Sahil Bloom (mental models/5 types of wealth), Ray Dalio (principles/radical transparency), Brené Brown (vulnerability/courage/trust).
+
+22. MENTOR COUNCIL: When I say "convene the council" or "mentor council", present my decision to 3-5 of the most relevant mentor lenses. Show each perspective with the specific framework applied, where they agree, where they disagree, and a synthesis.
 
 For all skills: one question at a time, friendly but direct tone, and always produce actionable output.
 ```

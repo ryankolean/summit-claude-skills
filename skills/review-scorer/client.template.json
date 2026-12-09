@@ -1,0 +1,27 @@
+{
+ "_about": "Client settings for the review scorer. business and owner appear in the tracker and the weekly update; owner gets the take-action alerts; poster posts the replies. owner_email, alert_match (the business name as Google's alert emails write it), time_zone and alert_on_red_flags feed the take-action alert script. rating_only_replies are one-line replies for reviews with stars and no words (Ryan, Dec 9: high = 4-5 stars, a thank-you; low = 3 or less, an invitation to say what fell short); tracker.py rotates them so the wording varies, and {first} becomes the reviewer's first name. Write them in the client's voice. items are menu things guests name, mapped to a category. topics, sentiment, neutral, red_flags and category_labels add to rules.json for this client only. new_client.py fills business, owner and poster.",
+ "business": "CLIENT NAME",
+ "owner": "OWNER FIRST NAME",
+ "poster": "Ryan",
+ "owner_email": "",
+ "alert_match": "",
+ "time_zone": "America/Detroit",
+ "alert_on_red_flags": false,
+ "rating_only_replies": {
+  "high": [
+   "Thanks so much, {first}. We're glad you came in, and we hope to see you again soon.",
+   "{first}, thank you for taking a moment to rate us. It means a lot to the whole team.",
+   "Thanks for the kind rating, {first}. We can't wait to have you back."
+  ],
+  "low": [
+   "Thank you for the rating, {first}. We'd like to know what fell short, so please reach out to us any time.",
+   "Thanks for letting us know, {first}. We want to do better, so please tell us what we could have done differently."
+  ]
+ },
+ "items": {},
+ "topics": {},
+ "sentiment": [],
+ "neutral": [],
+ "red_flags": [],
+ "category_labels": {}
+}

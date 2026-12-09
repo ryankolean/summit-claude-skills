@@ -1,0 +1,49 @@
+{
+ "_about": "Made-up demo client used by the tests. Harbor Street Kitchen is not a real business, and every name and review in this folder is invented.",
+ "business": "Harbor Street Kitchen",
+ "owner": "Alex",
+ "poster": "Jordan",
+ "owner_email": "owner@example.com",
+ "alert_match": "Harbor Street Kitchen",
+ "time_zone": "America/New_York",
+ "alert_on_red_flags": false,
+ "rating_only_replies": {
+  "high": [
+   "Thanks so much, {first}. We're glad you came in, and we hope to see you again soon.",
+   "{first}, thank you for taking a moment to rate us. It means a lot to the whole team.",
+   "Thanks for the kind rating, {first}. We can't wait to have you back.",
+   "We appreciate it, {first}. Come say hi again next time you're nearby."
+  ],
+  "low": [
+   "Thank you for the rating, {first}. We'd like to know what fell short, so please reach out to us any time.",
+   "Thanks for letting us know, {first}. We want to do better, so please tell us what we could have done differently."
+  ]
+ },
+ "items": {
+  "fish tacos": "food",
+  "tacos": "food",
+  "burger": "food",
+  "smash burger": "food",
+  "fries": "food",
+  "chowder": "food",
+  "clam chowder": "food",
+  "salad": "food",
+  "brunch": "food",
+  "pancakes": "food",
+  "dessert": "food",
+  "pie": "food",
+  "margarita": "drink",
+  "margaritas": "drink",
+  "cocktail": "drink",
+  "cocktails": "drink",
+  "beer": "drink",
+  "draft list": "drink",
+  "wine": "drink",
+  "coffee": "drink"
+ },
+ "topics": {},
+ "sentiment": [],
+ "neutral": [],
+ "red_flags": [],
+ "category_labels": {}
+}
