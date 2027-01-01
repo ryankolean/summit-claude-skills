@@ -115,7 +115,8 @@ before anything is published or sent.
 2. `node ~/code/summit-components/scripts/use-tags.mjs <client-repo>` (pins `github:` tags).
 3. Replace sample content in `site/{brand,entity,home}.json` and `public/`.
 4. `pnpm install && pnpm build` (Astro: `dist/`; Next: `STATIC_EXPORT=1` writes `out/`).
-5. Work through `decisions/implementation-doc.md` one PR per entry. Components come from
+5. Before styling a page, read `polish.md` in this skill's folder and apply its eight finishing habits.
+6. Work through `decisions/implementation-doc.md` one PR per entry. Components come from
    `registry.json`; new ones follow `docs/ADDING_A_COMPONENT.md` in summit-components.
 
 ## 6 Motion
