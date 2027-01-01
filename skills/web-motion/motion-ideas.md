@@ -63,6 +63,31 @@ Rules for the plan:
 | Footer | Oversized wordmark that reveals as you reach the end | ScrollTrigger scrub on clip-path |
 | Forms | Field focus, success check draws in | GSAP DrawSVG, React Bits Micro (`SpringCheck`) |
 
+## Control menu
+
+Ten ready-made control transitions from the summit-components motion library.
+
+- Offer at most three for one site, chosen from controls the page already has. Never add a control
+  just to show a transition.
+- List the ones that fit in the motion plan, and let the person choosing pick by name.
+- Copy the matching `data-option` block from the file, then restyle it with the site's own
+  `--summit-*` tokens.
+
+Files are in `summit-components/motion/examples/`.
+
+| Option | What the visitor sees | Good for | Not for | File |
+|---|---|---|---|---|
+| `magnetic-button` | Button leans a few pixels toward the mouse | The one main button on a page | Phones (it does nothing there) or several buttons | `06-micro-interactions.html` |
+| `tab-pill` | Highlight slides to the chosen tab | Menus, price lists, hours | More than five choices | `09-practical-controls.html` |
+| `corner-menu` | Menu grows from its button's corner | Account areas and tools | A site's main navigation | `09-practical-controls.html` |
+| `search-expand` | Icon opens into a search field | Shops and sites with many articles | Sites with no real search, or where search is the main task | `09-practical-controls.html` |
+| `button-progress` | Button becomes its own progress bar | Uploads and long tasks with real progress | A contact form, which shows "Sending" and then the result | `09-practical-controls.html` |
+| `skeleton-handoff` | Grey placeholders fade into real content | Live stock, bookings and search results | Content already in the built page | `09-practical-controls.html` |
+| `toggle-squash` | Switch knob stretches as it slides | Settings that apply at once | A choice sent with a form | `10-accent-controls.html` |
+| `liquid-heart` | Heart fills with moving liquid | Saves and favorites on playful brands | Formal brands, or more than one style per site | `10-accent-controls.html` |
+| `velocity-tilt` | Slider's value bubble leans as it moves | Price filters and quote calculators | Pages with no slider | `10-accent-controls.html` |
+| `hold-to-confirm` | Hold to finish a delete | Signed-in tools and admin screens | Public client pages | `10-accent-controls.html` |
+
 ## Self-contained SVG scenes
 
 Route map, paper cutout, blueprint, kinetic type and liquid morph each work as inline SVG (or stacked
