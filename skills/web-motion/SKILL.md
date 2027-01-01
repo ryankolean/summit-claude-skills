@@ -42,6 +42,8 @@ reactbits.dev category pages (live previews with prop controls).
   effect with GSAP using the React Bits source as a reference. Vue and Svelte have official ports
   (vue-bits.dev, sveltebits.xyz).
 - **Smooth scroll:** Lenis or GSAP ScrollSmoother, never both.
+- **Buttons, tabs, menus, switches and loading states:** the Control menu in
+  [motion-ideas.md](motion-ideas.md) first. No library needed.
 
 ## Integration rules
 
