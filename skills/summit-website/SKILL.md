@@ -144,6 +144,10 @@ Profile: `app` if `site.config.json` needs auth, database or serverActions, or t
 personal data; otherwise `brochure`. Follow the **site-security** skill for triage and fixes.
 `SECURITY-REPORT.md` goes to `~/code/summit-intake/<client>/`, never the public site repo.
 
+Then run the look and honesty check in [`look-check.md`](look-check.md) from the site repo root: 12
+checks, one report line each (pass, found with file and line, or needs a browser). Checks 1 to 6
+must be fixed before 8 Launch. Checks 7 to 12 are reported and Ryan decides.
+
 ## 8 Launch (SUMMIT-252 not built yet: do it by hand)
 
 1. `SITE_MODE=production SITE_URL=https://<domain> pnpm build`
@@ -174,6 +178,8 @@ Live URL: read the repo's `CNAME` (custom domain) before assuming a `github.io` 
 no `AGENTS.md`, follow its README and the global rules.
 Keep the stack. Decisions stay in the intake repo until adoption. Then PR 1 "adopt in place" per
 `implementation-doc.md`.
+Also run [`look-check.md`](look-check.md) on the existing site and add its 12 lines to the audit.
+Change nothing yet: finds in checks 1 to 6 become implementation-doc entries, 7 to 12 go to Ryan.
 
 ## Rules
 
