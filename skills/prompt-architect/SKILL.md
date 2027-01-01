@@ -42,6 +42,9 @@ Ask one question at a time until you know:
    reuse repeatedly with different inputs?"
 5. **Variables:** "What changes each time you use this? (e.g., different data,
    different audience, different topic)"
+6. **How far to push it:** "Is a solid answer enough, or do you want a stretch
+   target?" Ask this only for a new idea, or for work with a number that
+   matters (speed, cost, time). Skip it for routine tasks.
 
 ## Phase 2: Build the Prompt
 
@@ -80,6 +83,16 @@ One bad example showing what to avoid (optional but powerful).
 Hard rules the prompt must follow.
 "Do NOT include...", "Always start with...", "Keep under X words..."
 
+[STRETCH GOAL] (optional: new ideas, or work with a number that matters)
+Target: one result, with a number, far past what small fixes can reach.
+Must stay true: what may not break, be faked, or be cut to get there.
+Method: find the one change that makes the target possible, not more hours.
+Proof: how the result is measured, before and after.
+Honest limit: "If the target can't be reached, say how far this really gets
+and what sets the limit. That counts as a good answer."
+Guesses: mark every number that is a guess.
+First step: one test that fits in a day, with the result that means stop.
+
 [QUALITY CHECKS]
 Self-verification steps.
 "Before responding, verify that: [checklist]"
@@ -97,6 +110,8 @@ Before delivering the prompt, verify it passes ALL of:
 - [ ] **Format specified:** Output structure is explicit, not implied
 - [ ] **Tested mentally:** You can imagine running this prompt and getting
   a consistent, useful result
+- [ ] **Stretch goal is safe (if used):** It has one target, something that
+  must stay true, a way to measure it, and permission to miss it
 
 ## Phase 3: Deliver
 
@@ -138,3 +153,5 @@ so Claude activates it automatically?"
 - **decompose → prompt-architect:** For each automatable step, build the prompt
 - **prompt-architect → workflow-lock:** Once the prompt works well, lock it into
   a repeatable workflow template
+- **prompt-architect → devils-advocate:** When a [STRETCH GOAL] was used on an
+  idea, the answer is a candidate, not a plan. Run devils-advocate on it next
