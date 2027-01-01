@@ -97,6 +97,7 @@ budget, reduced-motion fallbacks) and write the plan into that section. Use `fro
 Stack rule (docs/STACK_DECISION.md): Astro for content sites, Next for auth/database/server actions,
 Vite only for SEO-irrelevant SPAs. Cloudflare Pages for production (GitHub Pages cannot send
 headers or 301s).
+Selling online: pick the setup with `online-store.md` (four questions, first yes wins) and record it.
 
 ## 4 Proposal (SUMMIT-247, docs/PROPOSALS.md)
 
@@ -155,6 +156,7 @@ personal data; otherwise `brochure`. Follow the **site-security** skill for tria
    the gap in the security report. Ryan decides.
 5. Copy `site-security/templates/github/security.yml` into the repo so every PR runs the scans.
 6. DNS, host settings and the go-live switch are Ryan's.
+7. Site sells online: every "Before launch" line in `online-store.md` passes before step 6.
 
 ## 9 Monitor
 
