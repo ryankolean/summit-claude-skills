@@ -12,6 +12,7 @@ Six specialized marketing role prompts plus a System Flow that orchestrates them
 - User wants any of: audience research, brand positioning, content strategy, copywriting (hooks/scripts/CTAs), post-performance analysis, content repurposing.
 - User invokes a single role ("act as the brand strategist on this offer") OR runs the full pipeline ("run the marketing flow on summit's freedom-at-45 mini-app").
 - User wants Operator Prompting formula applied to a marketing request.
+- User is designing how an app or game gets people started or coming back (onboarding, progress, reminders, streaks, rewards, comparison, sharing, price display): load `references/app-motivation.md` before proposing any pattern.
 
 If the request is non-marketing, exit and route elsewhere.
 
