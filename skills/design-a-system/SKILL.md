@@ -74,6 +74,8 @@ Read a Layer 2 file when you enter the phase that depends on it. Do not preload 
 
 If the class is ambiguous, ask before Phase 0. Once the class is known, load `references/system-classes.md` for class-specific vocabulary.
 
+When the system is an app or game with parts that get people started or bring them back (onboarding, progress, reminders, streaks, rewards, price display), load the shared guide `../summit-marketing-team/references/app-motivation.md` (it lives in the `summit-marketing-team` skill) before Phase 2.
+
 ## Five-Phase Workflow
 
 Each phase has a one-line job here. Detailed prompts and rubrics live in `references/phase-playbook.md` — load it when you enter the phase.
