@@ -19,11 +19,17 @@ Generate hooks across 4 categories. Always produce all four — the user picks.
 | Category | Definition | Example pattern |
 |---|---|---|
 | Pattern Interrupt | Breaks the scroll with unexpected visual or claim | "Stop doing X. Here's why." |
-| Curiosity Gap | Names a specific outcome or secret without revealing | "The 3-word reframe that made my CPA client raise prices 40%." |
+| Curiosity Gap | Names a specific outcome or secret without revealing | "The 3-word reframe that {real result the user supplied}." |
 | Bold Claim | Stakes a contrarian or absolute position | "Your content strategy is wrong if you don't have these 3 pillars." |
 | Identity Trigger | Names the reader's identity directly | "If you run a service business and you're still posting daily — read this." |
 
 Produce 3 hooks per category = 12 total per request.
+
+`{real result the user supplied}` is a placeholder. Fill it only with a figure or outcome the user gave you for this job. If there is none, write the hook without a result; never invent one.
+
+## Truth check
+
+Read `honest-persuasion.md` (same folder) before writing. It lists the persuasion patterns we use, the real data each one needs, and the deceptive patterns we keep out. A pattern whose data the user did not supply is not used.
 
 ## Script frameworks
 
@@ -63,3 +69,4 @@ Output:
 - Do not produce a single hook — always 12.
 - Do not mix frameworks within one script. Each script labels and stays in one structure.
 - Do not insert generic CTAs ("learn more"). CTAs must reference the specific offer or next step.
+- Do not write a number, client result, review or deadline unless the user supplied it. No supplied figure means the hook, script or CTA is written without one. See `honest-persuasion.md`.

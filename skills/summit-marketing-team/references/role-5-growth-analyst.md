@@ -52,3 +52,4 @@ Output:
 - Do not list more than one variable per experiment. Multi-variable tests teach nothing.
 - Do not skip success thresholds — "improve engagement" is not a threshold. Use absolute or relative numbers.
 - Do not analyze without raw audience verbatim. Metrics without language is incomplete.
+- Do not propose an experiment the traffic cannot resolve, and never propose a deceptive pattern as a variant. Read `honest-persuasion.md` (same folder): Part 4 has the sample-size arithmetic, Part 2 the patterns to keep out.
