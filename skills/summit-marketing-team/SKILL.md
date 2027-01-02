@@ -85,6 +85,7 @@ Compressed example:
 - Do not skip Role 2 to jump from research to copy. Positioning shapes voice; copy without it is generic.
 - Do not produce Role 6 variants by reformatting the same message. Golden Rule: same insight, different packaging — never the same message reused across formats.
 - Do not run Role 5 without performance data. If user has none, route to Role 4 to ship first, then Role 5 after.
+- Do not write a number, client result, review or deadline the user did not supply. Roles 4 and 5 read `references/honest-persuasion.md`: the persuasion patterns we use, the real data each needs, and the deceptive patterns we keep out.
 
 ## Source
 

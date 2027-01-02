@@ -144,6 +144,12 @@ Profile: `app` if `site.config.json` needs auth, database or serverActions, or t
 personal data; otherwise `brochure`. Follow the **site-security** skill for triage and fixes.
 `SECURITY-REPORT.md` goes to `~/code/summit-intake/<client>/`, never the public site repo.
 
+Persuasion check: read `honest-persuasion.md` in the **summit-marketing-team** skill
+(`~/.claude/skills/summit-marketing-team/references/honest-persuasion.md`) and walk the built pages
+against its Part 2 (K1 to K10) and the Part 3 rules for the product type. Every stock count,
+deadline, review, activity number and "was" price on the page must trace to a record; fix each hit
+with the listed Part 1 pattern or remove it.
+
 ## 8 Launch (SUMMIT-252 not built yet: do it by hand)
 
 1. `SITE_MODE=production SITE_URL=https://<domain> pnpm build`
